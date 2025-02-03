@@ -206,5 +206,3 @@ foreach ($colors as $color) {
 - **Logical Operators**: Output boolean results based on logical conditions.
 - **Conditionals**: Output messages based on conditions.
 - **Loops**: Output repeated messages or values based on iteration.
-
-Let me know if you need further clarification! 😊
